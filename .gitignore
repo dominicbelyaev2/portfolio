@@ -7,3 +7,7 @@ uploads/
 Thumbs.db
 desktop.ini
 *.tmp
+
+# NUSTARS battery sled - pulled from the public site 2026-11-30, kept locally.
+nustars.html
+assets/img/projects/nustars/
